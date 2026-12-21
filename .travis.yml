@@ -8,9 +8,9 @@ jobs:
       env: TEST_SUITE=LINT
 
     - stage: 'Old node versions'
-      node_js: '0.10'
+      node_js: '0.12'
       env: TEST_SUITE=SHELL
-    - node_js: '0.10'
+    - node_js: '0.12'
       env: TEST_SUITE=ACCEPTANCE
 
     - stage: 'Slightly less old node versions'
