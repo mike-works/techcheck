@@ -48,7 +48,7 @@
     "@types/mocha": "2.2.48",
     "@types/node": "9.6.61",
     "@types/semver": "5.5.0",
-    "chai": "4.2.0",
+    "chai": "4.5.0",
     "chai-as-promised": "7.1.2",
     "concurrently": "3.6.1",
     "husky": "1.1.4",
